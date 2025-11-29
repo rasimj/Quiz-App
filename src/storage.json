@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "question": "2+2",
+    "options": [4, 6, 8, 10],
+    "correctAnswer": 4,
+    "yourAnswer": null
+  },
+  {
+    "id": 2,
+    "question": "3+3",
+    "options": [4, 6, 8, 10],
+    "correctAnswer": 6,
+    "yourAnswer": null
+  },
+  {
+    "id": 3,
+    "question": "4+4",
+    "options": [4, 6, 8, 10],
+    "correctAnswer": 8,
+    "yourAnswer": null
+  },
+  {
+    "id": 4,
+    "question": "5+5",
+    "options": [4, 6, 8, 10],
+    "correctAnswer": 10,
+    "yourAnswer": null
+  },
+  {
+    "id": 5,
+    "question": "4*2",
+    "options": [4, 6, 8, 10],
+    "correctAnswer": 8,
+    "yourAnswer": null
+  },
+  {
+    "id": 6,
+    "question": "8/4+2",
+    "options": [4, 6, 8, 10],
+    "correctAnswer": 4,
+    "yourAnswer": null
+  },
+  {
+    "id": 7,
+    "question": "24/4",
+    "options": [4, 6, 8, 10],
+    "correctAnswer": 6,
+    "yourAnswer": null
+  },
+  {
+    "id": 8,
+    "question": "15*2/5",
+    "options": [4, 6, 8, 10],
+    "correctAnswer": 6,
+    "yourAnswer": null
+  },
+  {
+    "id": 9,
+    "question": "5+3",
+    "options": [4, 6, 8, 10],
+    "correctAnswer": 8,
+    "yourAnswer": null
+  },
+  {
+    "id": 10,
+    "question": "36/6",
+    "options": [4, 6, 8, 10],
+    "correctAnswer": 6,
+    "yourAnswer": null
+  }
+]
